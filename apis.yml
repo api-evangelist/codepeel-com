@@ -1,0 +1,27 @@
+aid: codepeel-com
+name: CodePeel
+description: 'CodePeel is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/codepeel-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-08'
+modified: '2026-12-08'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://www.codepeel.com
+- type: Documentation
+  url: https://www.codepeel.com/docs/mcp
+x-submission-notes: AI PR review; MCP server for Claude Code/Cline (docs/mcp). MCP-only, no REST API
+x-submission-probe: docs/mcp 200, nonsense 404
